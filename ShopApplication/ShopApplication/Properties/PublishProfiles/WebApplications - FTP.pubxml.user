@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAHCNN0MiNcUqa3EACBNKb2QAAAAACAAAAAAAQZgAAAAEAACAAAABXREf6TCPssuVMk4PhWkoaFIy/3cUI7qC9wsf7gmcziQAAAAAOgAAAAAIAACAAAACIDUtcnRP8IXbyxjZNo5ojKQeY90USW9fLEe2cxeu4MIAAAABizE7KcMzfkfKI+HhHlqf5FDQEyIuPqtSdcI+vOLuZq2RLUfhnj8BMQxaZDC12FRVYmvcByMuTJ0JoNre8wBZ+H5CHnhc1d9k/PD035BR/wm2k6nxZblM70XouJcnvyUGj38BcL7jdU5hZrw4LwvLgZOwMsuAS36HgT1zfw7v9ckAAAADcamGvfRMtm/EfU06NUpC6CMjfIc2F77+kXZ3UPyqCpzah8NeBZ4zwZ0NpZwgBHOQ6TokeWwdksoKWuUKWQERF</EncryptedPassword>
+  </PropertyGroup>
+</Project>
